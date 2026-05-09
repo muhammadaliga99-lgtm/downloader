@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Media Downloader Telegram Bot</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #111832;
+      --text: #e6ecff;
+      --muted: #9fb0e0;
+      --accent: #5b8cff;
+      --ok: #21c55d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at top right, #18244d 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    .card {
+      width: min(900px, 100%);
+      background: linear-gradient(180deg, #141d3f, var(--card));
+      border: 1px solid #24315f;
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, .35);
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(24px, 4vw, 36px); }
+    p { color: var(--muted); line-height: 1.6; }
+    .badge {
+      display: inline-block;
+      background: rgba(91, 140, 255, .15);
+      border: 1px solid #2b4aac;
+      color: #bdd0ff;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      margin-bottom: 14px;
+    }
+    ul {
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+    li {
+      background: rgba(255, 255, 255, .02);
+      border: 1px solid #2a376a;
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    code {
+      color: #e8f0ff;
+      background: rgba(255, 255, 255, .06);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+    .ok { color: var(--ok); }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">Telegram Downloader Bot</span>
+    <h1>Bot ishga tayyor</h1>
+    <p>
+      Bu sahifa botning web qismi. Asosiy Telegram bot logikasi serverda ishlaydi
+      (<code>bot.js</code>). Botga link yuborsangiz, u media faylni yuklab sizga qaytaradi.
+    </p>
+    <ul>
+      <li><strong>1)</strong> <code>npm install</code></li>
+      <li><strong>2)</strong> <code>.env</code> faylga token yozing</li>
+      <li><strong>3)</strong> <code>npm run start</code></li>
+      <li class="ok"><strong>Tayyor:</strong> Telegram ichida botga URL yuboring</li>
+    </ul>
+  </main>
+</body>
+</html>

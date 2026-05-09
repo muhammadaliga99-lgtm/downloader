@@ -1,0 +1,21 @@
+{
+  "name": "telegram-media-downloader-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot to download media from links (YouTube, Instagram, TikTok, Pinterest, etc.)",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "downloader",
+    "yt-dlp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
